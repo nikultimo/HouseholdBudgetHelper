@@ -1,5 +1,11 @@
 # Telegram Budget Helper
 
+**From receipt to spreadsheet, with a review step.** Send a message like “coffee 200”, a photo of a receipt or a voice note. Check the proposed entry before saving it. Corrections leave a record in the ledger.
+
+`Telegram → intent routing → extraction → your confirmation → Excel → Yandex Disk`
+
+The bot handles personal financial data. Review the model provider and storage settings before connecting a real account.
+
 A personal finance Telegram bot that understands natural-language messages, photo receipts, and voice. It classifies intent with an LLM router, writes confirmed transactions to an Excel file, and syncs with Yandex Disk. Powered by OpenRouter (Gemini / GPT-4o / Claude, configurable).
 
 ---
@@ -434,3 +440,7 @@ systemctl --user daemon-reload
 systemctl --user enable --now budget-bot
 journalctl --user -u budget-bot -f   # логи
 ```
+
+---
+
+[Nikita Sevostianov](https://nikultimo.github.io/) · [Telegram](https://t.me/NikitaSevostianov) · [Discuss a project](https://t.me/nikultimo)
